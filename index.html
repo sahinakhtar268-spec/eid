@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eid Mubarek — Princess Sania</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="content">
+        <div>
+          <h1 class="title">
+            Eid Mubarek
+            <span class="script">My Princess</span>
+          </h1>
+
+          <p class="subtitle">
+            Eid Mubarek <b>my princess</b> — <b>Princess Sania</b>.
+            May your heart be full of peace, love, and unforgettable happiness.
+          </p>
+
+          <div class="badgeRow">
+            <div class="badge"><span class="dot"></span>To: Sania 💛</div>
+            <div class="badge"><span class="dot" style="background:linear-gradient(180deg,var(--aqua),#35b7ff)"></span>From: Me</div>
+            <div class="badge"><span class="dot" style="background:linear-gradient(180deg,var(--pink),#ff3aa7)"></span>Eid wishes</div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="frame">
+            <div class="frameInner">
+              <div class="spark" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2l1.2 6.2L20 12l-6.8 3.8L12 22l-1.2-6.2L4 12l6.8-3.8L12 2z" stroke="#fff" stroke-width="1.5"/>
+                  <path d="M12 6l.7 3.6L16 12l-3.3 2.4L12 18l-.7-3.6L8 12l3.3-2.4L12 6z" fill="rgba(255,211,110,.35)"/>
+                </svg>
+              </div>
+
+              <div class="princess">Princess Sania</div>
+              <div class="love">My heart is wishing you eid mubarek, my princess.</div>
+              <button class="btn" id="celebrateBtn" type="button">Celebrate ✨</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- “Fullstack-like” guestbook (local storage) -->
+      <div class="guestbook">
+        <div class="guestbookBox">
+          <div class="guestbookHeader">
+            <div>
+              <h2 class="h2">Eid Guestbook ✨</h2>
+              <div class="smallMuted">Everyone can leave a wish for Sania (saved on this device).</div>
+            </div>
+          </div>
+
+          <form id="guestForm" class="formRow" autocomplete="off">
+            <input id="guestName" class="input" type="text" maxlength="40" placeholder="Your name (optional)" />
+            <textarea id="guestMessage" class="input textarea" maxlength="500" placeholder="Write Eid Mubarek…" required></textarea>
+            <button class="btn addBtn" type="submit">Send 💌</button>
+          </form>
+
+          <div id="guestList" class="remarks" aria-live="polite"></div>
+
+
+        </div>
+      </div>
+
+      <div class="footer">
+        <div>Made with ❤️ for Princess Sania</div>
+        <div id="timeNote">Loading…</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
